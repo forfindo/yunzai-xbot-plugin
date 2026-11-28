@@ -1,0 +1,14 @@
+xopenbot.js
+  h_7037025082b470 52
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "02ec6f3b0c7817befcf1d793e8e06626e238c50b",
+  "prompts": {},
+  "humans": {
+    "h_7037025082b470": {
+      "author": "forfindo <3530766280@qq.com>"
+    }
+  }
+}
